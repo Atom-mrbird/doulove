@@ -64,11 +64,11 @@ struct PaywallView: View {
                     .font(.caption)
                     .foregroundColor(.white.opacity(0.6))
 
-                    Link("Terms of Use", destination: URL(string: "https://example.com/terms")!)
+                    Link("Terms of Use", destination: URL(string: "https://github.com/Atom-mrbird/doulove/blob/main/TERMS_OF_USE.md")!)
                         .font(.caption)
                         .foregroundColor(.white.opacity(0.6))
 
-                    Link("Privacy Policy", destination: URL(string: "https://example.com/privacy")!)
+                    Link("Privacy Policy", destination: URL(string: "https://github.com/Atom-mrbird/doulove/blob/main/PRIVACY_POLICY.md")!)
                         .font(.caption)
                         .foregroundColor(.white.opacity(0.6))
                 }
